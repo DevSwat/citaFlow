@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DATOS/DATOS.csproj" />
+  <Project Path="NEGOCIOS/NEGOCIOS.csproj" />
+  <Project Path="PRESENTACION/PRESENTACION.csproj" />
+</Solution>
